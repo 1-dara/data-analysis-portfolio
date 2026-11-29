@@ -20,6 +20,10 @@ This repository serves as my central hub. It contains my foundational practice p
   *Tools: Python, PostgreSQL, Tableau*
   Analyzed 99,493 patient encounters to identify high-risk cohorts for 30-day readmissions. Discovered counter-intuitive risk factors (younger patients and ER history) and delivered a strategic memo to reduce hospital penalties.
 
+- **[Telco Customer Churn Analysis (Marketing)](https://github.com/1-dara/telco-churn)**
+  *Tools: Python, Tableau*
+  Analyzed 7,032 telecom customers to identify churn drivers. Built an executive dashboard with KPIs showing that month-to-month contracts and lack of tech support for fiber optic users are the biggest retention risks.
+  
 *(More capstones coming soon)*
 
 ---
