@@ -5,7 +5,7 @@ I am a data analyst focused on turning raw, messy data into clear business decis
 
 This repository serves as my central hub. It contains my foundational practice projects across the data stack, while my comprehensive end-to-end projects are hosted in their own dedicated repositories.
 
-## 🛠️ Technical Toolkit
+##  Technical Toolkit
 - **Languages:** Python (pandas, numpy, seaborn, matplotlib), SQL
 - **Databases:** PostgreSQL
 - **Visualization & BI:** Tableau, Excel (PivotTables, Advanced Formulas)
@@ -13,26 +13,29 @@ This repository serves as my central hub. It contains my foundational practice p
 
 ---
 
-## 🚀 Capstone Projects (End-to-End)
+##  Capstone Projects (End-to-End)
 *These are my flagship projects. Each repository contains the full workflow: problem definition, data cleaning, exploratory analysis, SQL querying, interactive dashboards, and executive memos.*
 
-- **[Hospital Readmission Risk Analysis (Healthcare)](https://github.com/1-dara/healthcare-readmission)**
-*Tools: Python, PostgreSQL, Tableau*
-  Analyzed 99,493 patient encounters to identify high-risk cohorts for 30-day readmissions. Discovered counter-intuitive risk factors (younger patients and ER history) and delivered a strategic memo to reduce hospital penalties.
+### 1. [Hospital Readmission Risk Analysis (Healthcare)](https://github.com/1-dara/healthcare-readmission)
+- **Tools: Python, PostgreSQL, Tableau**
 
-- **[Telco Customer Churn Analysis (Marketing)](https://github.com/1-dara/telco-churn)**
-*Tools: Python, Tableau*
-  Analyzed 7,032 telecom customers to identify churn drivers. Built an executive dashboard with KPIs showing that month-to-month contracts and lack of tech support for fiber optic users are the biggest retention risks.
+Analyzed 99,493 patient encounters to identify high-risk cohorts for 30-day readmissions. Discovered counter-intuitive risk factors (younger patients and ER history) and delivered a strategic memo to reduce hospital penalties.
+
+### 2. [Telco Customer Churn Analysis (Marketing)](https://github.com/1-dara/telco-churn)
+- **Tools: Python, Tableau**
+
+Analyzed 7,032 telecom customers to identify churn drivers. Built an executive dashboard with KPIs showing that month-to-month contracts and lack of tech support for fiber optic users are the biggest retention risks.
   
-- **[Loan Default Risk Analysis (Finance)](https://github.com/1-dara/loan-default-risk)**
-*Tools: Python, Tableau*
-  Analyzed 44,005 Lending Club loans to identify default patterns across loan purposes and credit grades. Built a 3-chart Tableau dashboard revealing a 22.36% capital default rate and highlighting Grade G / 60-month loans as highest risk.
+### 3. [Loan Default Risk Analysis (Finance)](https://github.com/1-dara/loan-default-risk)
+- **Tools: Python, Tableau**
+
+Analyzed 44,005 Lending Club loans to identify default patterns across loan purposes and credit grades. Built a 3-chart Tableau dashboard revealing a 22.36% capital default rate and highlighting Grade G / 60-month loans as highest risk.
 
 *(More capstones coming soon)*
 
 ---
 
-## 📁 Foundational Projects (In this repository)
+##  Foundational Projects (In this repository)
 These projects demonstrate my ability to handle data at each stage of the analytics lifecycle.
 
 ### 1. Excel: Business Intelligence & Pivots (`/excel`)
@@ -54,11 +57,11 @@ These projects demonstrate my ability to handle data at each stage of the analyt
 
 ---
 
-## 📈 What I Focus On
+##  What I Focus On
 1. **Data Integrity:** I don't just run queries; I audit missing values, fix encoding issues, and document my cleaning decisions.
 2. **Business Context:** Every project ends with a "so what?" I provide recommendations that a manager can actually act on.
 3. **Continuous Growth:** I am actively expanding my portfolio into new industries (Marketing, Finance, Supply Chain) to build versatile analytical skills.
 
-## 📫 Let's Connect
+##  Let's Connect
 - **LinkedIn:** [Irene Okon](https://www.linkedin.com/in/irene-okon-1a7005432)
 - **Email:** [ireneokon01@gmail.com](mailto:ireneokon01@gmail.com)
