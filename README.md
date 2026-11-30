@@ -24,6 +24,10 @@ This repository serves as my central hub. It contains my foundational practice p
   *Tools: Python, Tableau*
   Analyzed 7,032 telecom customers to identify churn drivers. Built an executive dashboard with KPIs showing that month-to-month contracts and lack of tech support for fiber optic users are the biggest retention risks.
   
+  - **[Loan Default Risk Analysis (Finance)](https://github.com/1-dara/loan-default-risk)**
+  *Tools: Python, Tableau*
+  Analyzed 44,005 Lending Club loans to identify default patterns across loan purposes and credit grades. Built a 3-chart Tableau dashboard revealing a 22.36% capital default rate and highlighting Grade G / 60-month loans as highest risk.
+  
 *(More capstones coming soon)*
 
 ---
