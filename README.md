@@ -17,19 +17,24 @@ This repository serves as my central hub. It contains my foundational practice p
 *These are my flagship projects. Each repository contains the full workflow: problem definition, data cleaning, exploratory analysis, SQL querying, interactive dashboards, and executive memos.*
 
 ### 1. [Hospital Readmission Risk Analysis (Healthcare)](https://github.com/1-dara/healthcare-readmission)
-- **Tools: Python, PostgreSQL, Tableau**
+**Tools: Python, PostgreSQL, Tableau**
 
 Analyzed 99,493 patient encounters to identify high-risk cohorts for 30-day readmissions. Discovered counter-intuitive risk factors (younger patients and ER history) and delivered a strategic memo to reduce hospital penalties.
 
 ### 2. [Telco Customer Churn Analysis (Marketing)](https://github.com/1-dara/telco-churn)
-- **Tools: Python, Tableau**
+**Tools: Python, Tableau**
 
 Analyzed 7,032 telecom customers to identify churn drivers. Built an executive dashboard with KPIs showing that month-to-month contracts and lack of tech support for fiber optic users are the biggest retention risks.
   
 ### 3. [Loan Default Risk Analysis (Finance)](https://github.com/1-dara/loan-default-risk)
-- **Tools: Python, Tableau**
+**Tools: Python, Tableau**
 
 Analyzed 44,005 Lending Club loans to identify default patterns across loan purposes and credit grades. Built a 3-chart Tableau dashboard revealing a 22.36% capital default rate and highlighting Grade G / 60-month loans as highest risk.
+
+### 4. [British Airways Customer Experience Intelligence](https://github.com/1-dara/british-airways-customer-experience)
+**Tools: Python, Tableau**
+
+Analyzed 3,456 Skytrax reviews across 7 service dimensions. Built a KPI-driven dashboard identifying WiFi and Inflight Entertainment as the weakest services and "never fly again" as the top complaint.
 
 *(More capstones coming soon)*
 
