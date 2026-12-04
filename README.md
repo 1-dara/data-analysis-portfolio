@@ -36,6 +36,11 @@ Analyzed 44,005 Lending Club loans to identify default patterns across loan purp
 
 Analyzed 3,456 Skytrax reviews across 7 service dimensions. Built a KPI-driven dashboard identifying WiFi and Inflight Entertainment as the weakest services and "never fly again" as the top complaint.
 
+### 5. [Live Crypto Market Tracker](https://github.com/1-dara/live-crypto-data)
+  **Tools: Python, GitHub, Google Sheets, Looker Studio**
+  
+  Automated data pipeline: Python fetches live CoinGecko API data → GitHub CSV → Google Sheets (`IMPORTDATA`) → Looker Studio live dashboard. Refreshes hourly.
+
 *(More capstones coming soon)*
 
 ---
