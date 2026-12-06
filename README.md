@@ -41,6 +41,10 @@ Analyzed 3,456 Skytrax reviews across 7 service dimensions. Built a KPI-driven d
   
   Automated data pipeline: Python fetches live CoinGecko API data → GitHub CSV → Google Sheets (`IMPORTDATA`) → Looker Studio live dashboard. Refreshes hourly.
 
+### 6. [Live Weather Dashboard](https://github.com/1-dara/live-weather-data)
+  *Tools: Python, GitHub Actions, Google Sheets, Looker Studio*
+  Automated weather pipeline for 15 African cities: Open-Meteo API → Python → GitHub → Google Sheets → Looker Studio with geospatial map. Refreshes hourly.
+
 *(More capstones coming soon)*
 
 ---
