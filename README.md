@@ -42,9 +42,21 @@ Analyzed 3,456 Skytrax reviews across 7 service dimensions. Built a KPI-driven d
   Automated data pipeline: Python fetches live CoinGecko API data → GitHub CSV → Google Sheets (`IMPORTDATA`) → Looker Studio live dashboard. Refreshes hourly.
 
 ### 6. [Live Weather Dashboard](https://github.com/1-dara/live-weather-data)
-  *Tools: Python, GitHub Actions, Google Sheets, Looker Studio*
+  **Tools: Python, GitHub Actions, Google Sheets, Looker Studio**
+  
   Automated weather pipeline for 15 African cities: Open-Meteo API → Python → GitHub → Google Sheets → Looker Studio with geospatial map. Refreshes hourly.
 
+
+### 7. [HIV Surveillance Dashboard: Africa](https://github.com/1-dara/hiv-surveillance)
+  **Tools: Python, WHO GHO API, PostgreSQL, Tableau**
+
+  End-to-end public health surveillance pipeline: WHO API ingestion → cleaning → PostgreSQL → SQL analysis → Tableau dashboard covering 51 African countries from 2000 to 2025.
+
+### 8. [Maternal & Child Health Dashboard: Africa](https://github.com/1-dara/maternal-child-health)
+  **Tools: Python, WHO GHO API, World Bank API, PostgreSQL, Tableau**
+
+  Dual-API public health analysis across 54 African countries (2000–2023). Identified the "ANC paradox" in Nigeria and Sierra Leone's 1,250-point maternal mortality reduction.
+  
 *(More capstones coming soon)*
 
 ---
