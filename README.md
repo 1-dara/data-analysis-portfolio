@@ -57,6 +57,11 @@ Analyzed 3,456 Skytrax reviews across 7 service dimensions. Built a KPI-driven d
 
   Dual-API public health analysis across 54 African countries (2000–2023). Identified the "ANC paradox" in Nigeria and Sierra Leone's 1,250-point maternal mortality reduction.
   
+### 9. [dbt HIV Surveillance Transformation Layer](https://github.com/1-dara/dbt-hiv-transforms)
+  **Tools: dbt Core, PostgreSQL**
+
+  Transformation layer for the HIV surveillance pipeline: takes raw WHO API data loaded into PostgreSQL and builds a clean, analysis-ready view with a calculated death-rate metric.
+  
 *(More capstones coming soon)*
 
 ---
